@@ -1,0 +1,1 @@
+ALTER TABLE "business_settings" ALTER COLUMN "working_days" SET DEFAULT '{0,1,2,3,4,5,6}';

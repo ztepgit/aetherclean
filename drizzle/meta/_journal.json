@@ -1,0 +1,34 @@
+{
+  "version": "7",
+  "dialect": "postgresql",
+  "entries": [
+    {
+      "idx": 0,
+      "version": "7",
+      "when": 1798781165085,
+      "tag": "0000_init_tables",
+      "breakpoints": true
+    },
+    {
+      "idx": 1,
+      "version": "7",
+      "when": 1798781191534,
+      "tag": "0001_pg_extras_and_security",
+      "breakpoints": true
+    },
+    {
+      "idx": 2,
+      "version": "7",
+      "when": 1798865456667,
+      "tag": "0002_overlap_include_demo",
+      "breakpoints": true
+    },
+    {
+      "idx": 3,
+      "version": "7",
+      "when": 1798865858857,
+      "tag": "0003_default_working_days_all_week",
+      "breakpoints": true
+    }
+  ]
+}

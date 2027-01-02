@@ -78,7 +78,7 @@ export const businessSettings = pgTable('business_settings', {
   workingDays: integer('working_days')
     .array()
     .notNull()
-    .default([1, 2, 3, 4, 5, 6]),
+    .default([0, 1, 2, 3, 4, 5, 6]),
   bufferMinutes: integer('buffer_minutes').notNull().default(30),
   slotIntervalMinutes: integer('slot_interval_minutes').notNull().default(30),
   cancelNoticeHours: integer('cancel_notice_hours').notNull().default(24),
